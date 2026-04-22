@@ -1,0 +1,16 @@
+source install/setup.bash
+
+# Turn on the laptop webcam (do not need to run on GEM)
+ros2 run gem_yolo webcam_node.py
+
+# Run YOLO node
+ros2 run gem_yolo yolo.py
+
+
+===== [INFO of YOLO NODE] =====
+NODE NAME : "ultralytics_yolo"
+
+PUBLISHED TOPICS :
+(1) >>> /ultralytics_yolo/detection/image >>> Annotated image with YOLO boxes (TYPE=Image)
+(2) >>> /ultralytics_yolo/stop_sign_detection/detected >>> Stop-sign detection flag (TYPE=Bool)
+(3) >>> /ultralytics_yolo/human_detection/detected >>> Human detection flag (TYPE=Bool)

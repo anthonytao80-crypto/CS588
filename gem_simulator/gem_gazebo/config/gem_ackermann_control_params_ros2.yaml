@@ -1,0 +1,17 @@
+/**:
+  ros__parameters:
+    publishing_frequency: 30.0
+    left_front_wheel.steering_link_name: front_left_wheel_link
+    left_front_wheel.steering_controller_name: left_steering_ctrlr
+    left_front_wheel.axle_controller_name: left_front_wheel_ctrlr
+    left_front_wheel.diameter: 0.59
+    right_front_wheel.steering_link_name: front_right_wheel_link
+    right_front_wheel.steering_controller_name: right_steering_ctrlr
+    right_front_wheel.axle_controller_name: right_front_wheel_ctrlr
+    right_front_wheel.diameter: 0.59
+    left_rear_wheel.link_name: rear_left_wheel_link
+    left_rear_wheel.axle_controller_name: left_rear_wheel_ctrlr
+    left_rear_wheel.diameter: 0.59
+    right_rear_wheel.link_name: rear_right_wheel_link
+    right_rear_wheel.axle_controller_name: right_rear_wheel_ctrlr
+    right_rear_wheel.diameter: 0.59

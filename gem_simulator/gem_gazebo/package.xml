@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>gem_gazebo</name>
+  <version>1.0.0</version>
+  <description>Gazebo resources and helper nodes for the GEM simulator.</description>
+  <author email="hangcui1201@gmail.com">Hang Cui</author>
+  <maintainer email="hangcui1201@gmail.com">Hang Cui</maintainer>
+  <url type="repository">https://github.com/hangcui1201/POLARIS_GEM_e2_Simulator.git</url>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>ackermann_msgs</exec_depend>
+  <exec_depend>controller_manager</exec_depend>
+  <exec_depend>controller_manager_msgs</exec_depend>
+  <exec_depend>gazebo_msgs</exec_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>gazebo_ros2_control</exec_depend>
+  <exec_depend>gem_description</exec_depend>
+  <exec_depend>gem_ros2_compat</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>jsk_rviz_plugins</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <gazebo_ros gazebo_model_path="${prefix}/models/" gazebo_media_path="${prefix}" />
+  </export>
+</package>

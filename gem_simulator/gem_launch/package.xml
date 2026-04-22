@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>gem_launch</name>
+  <version>1.0.0</version>
+  <description>ROS 2 launch entrypoints for the GEM simulator.</description>
+  <author email="hangcui1201@gmail.com">Hang Cui</author>
+  <maintainer email="hangcui1201@gmail.com">Hang Cui</maintainer>
+  <url type="repository">https://github.com/hangcui1201/POLARIS_GEM_e2_Simulator.git</url>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>gem_description</exec_depend>
+  <exec_depend>gem_gazebo</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
